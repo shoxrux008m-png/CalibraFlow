@@ -1,0 +1,14 @@
+node_modules/
+.pnpm-store/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+backups/
+*.dump
+*.sql.gz
+supabase/.temp/
+supabase/.branches/
+coverage/
+.DS_Store
